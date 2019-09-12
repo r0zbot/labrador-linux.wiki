@@ -1,9 +1,13 @@
 # Arquivos Importantes #
 
 [phy.h](https://github.com/r0zbot/labrador-linux/blob/master/linux/include/linux/phy.h)
+
 [Host da NXP](https://github.com/r0zbot/labrador-linux/blob/master/linux/drivers/net/ethernet/nxp/lpc_eth.c)
+
 [PHY da Realtek](https://github.com/r0zbot/labrador-linux/blob/master/linux/drivers/net/phy/realtek.c)
+
 [Documentação do MDIO](https://github.com/r0zbot/labrador-linux/blob/master/linux/Documentation/devicetree/bindings/net/mdio.txt)
+
 [Explicação PHY HOST](https://events.linuxfoundation.org/wp-content/uploads/2017/12/chevallier-tenart-from-the-ethernet-mac-to-the-link-partner.pdf)
 
 # Funções #
