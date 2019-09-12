@@ -1,5 +1,7 @@
 # Arquivos Importantes #
 
+(explicação)[https://www.kernel.org/doc/Documentation/driver-model/platform.txt]
+
 [driver existente](https://github.com/r0zbot/labrador-linux/blob/master/linux/arch/arm/mach-caninos/ethernet.c)
 
 [MAC da NXP](https://github.com/r0zbot/labrador-linux/blob/master/linux/drivers/net/ethernet/nxp/lpc_eth.c)
