@@ -1,5 +1,7 @@
 # Arquivos Importantes #
 
+[LIVRO!!](http://www.makelinux.net/ldd3/)
+
 [explicação](https://www.kernel.org/doc/Documentation/driver-model/platform.txt)
 
 [driver existente](https://github.com/r0zbot/labrador-linux/blob/master/linux/arch/arm/mach-caninos/ethernet.c)
