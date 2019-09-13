@@ -1,0 +1,1 @@
+[Como o Kernel chama o módulo](https://stackoverflow.com/questions/22722520/who-calls-probe-function-in-driver-code)
