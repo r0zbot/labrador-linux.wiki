@@ -14,6 +14,8 @@
 
 [doc do MDIO](https://github.com/r0zbot/labrador-linux/blob/master/linux/Documentation/devicetree/bindings/net/mdio.txt)
 
+[DTS da Labrador](https://github.com/caninos-loucos/labrador-linux/blob/35925d97d3a90e0fcf1953d285c450793c1e7765/linux/arch/arm/boot/dts/caninos_labrador.dts)
+
 [Explicação PHY HOST](https://events.linuxfoundation.org/wp-content/uploads/2017/12/chevallier-tenart-from-the-ethernet-mac-to-the-link-partner.pdf)
 
 # Funções #
